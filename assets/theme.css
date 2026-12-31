@@ -14,3 +14,6 @@
 .contact-stack{grid-template-columns:repeat(2,minmax(0,1fr))}
 .contact-stack .sla{grid-column:1/-1}
 @media(max-width:540px){.contact-stack{grid-template-columns:1fr}}
+
+/* Leadership group labels use black for clear hierarchy. */
+.leadership-section .org-heading .eyebrow,.leadership-section .department-card>.eyebrow{color:#000000}
