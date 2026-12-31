@@ -8,3 +8,9 @@
 .country-pills{display:flex;flex-wrap:wrap;gap:9px;margin:0;padding:0;list-style:none}
 .country-pills li{padding:8px 12px;border:1px solid #c9eeeb;border-radius:999px;background:var(--soft);color:var(--teal-dark);font-size:12px;font-weight:650}
 @media(max-width:800px){.reach-list-layout{grid-template-columns:1fr}.reach-list-layout .reach-stat{padding:0 0 15px;border-right:0;border-bottom:1px solid var(--line)}}
+
+/* Place direct contact options beneath the full inquiry form. */
+.contact-grid{grid-template-columns:1fr}
+.contact-stack{grid-template-columns:repeat(2,minmax(0,1fr))}
+.contact-stack .sla{grid-column:1/-1}
+@media(max-width:540px){.contact-stack{grid-template-columns:1fr}}
